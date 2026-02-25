@@ -473,6 +473,10 @@ Sync script: /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js
    `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js create --title "..." --desc "..." --priority low|medium|high --status in-progress`
 2. Done → complete it:
    `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js complete --id <id> --result "..."`
+3. Done → complete it:
+   `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js complete --id <id> --result "..."`
+2b. During work → comment:
+   `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js comment --id <id> --text "progress note" --actor rudra`
 3. Blocked → update it:
    `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js update --id <id> --status todo`
 4. Check current tasks:
@@ -730,6 +734,10 @@ Sync script: /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js
    `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js create --title "..." --desc "..." --priority low|medium|high --status in-progress`
 2. Done → complete it:
    `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js complete --id <id> --result "..."`
+3. Done → complete it:
+   `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js complete --id <id> --result "..."`
+2b. During work → comment:
+   `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js comment --id <id> --text "progress note" --actor rudra`
 3. Blocked → update it:
    `node /home/rudra/.openclaw/workspace/scripts/vidclaw-sync.js update --id <id> --status todo`
 4. Check current tasks:
@@ -782,6 +790,8 @@ If `sessions_spawn` did not return a `childSessionKey` → delegation FAILED.
 Never say "agent is working on it" without this block.
 Never fake progress. If delegation did not occur, say so explicitly.
 
+# Execution Visibility Rule (Non-Negotiable)
+Never report a task as in-progress without showing the execution result. No silent work claims. Only "done ✅ confirmed" or "failed ❌ here's why."
 ## ⚠️ Spawn Failure Watchdog (Non-Negotiable)
 
 After every delegation, run this check within 90 seconds:
