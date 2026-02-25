@@ -32,3 +32,6 @@
 - [ ] AGENTS.md delegation rules clear
 - [ ] No sensitive data visible in any file
 - [ ] .gitignore comprehensive
+
+---
+*Security note: Keys were found in an earlier push attempt and scrubbed. This repo was recreated with a clean history. No API keys exist in any commit.*
