@@ -1,0 +1,48 @@
+model_list:
+  - model_name: gemini-pool
+    litellm_params:
+      model: gemini/gemini-2.5-flash
+      api_key: os.environ/GEMINI_KEY_1
+      rpm: 15
+  - model_name: gemini-pool
+    litellm_params:
+      model: gemini/gemini-2.5-flash
+      api_key: os.environ/GEMINI_KEY_2
+      rpm: 15
+  - model_name: gemini-pool
+    litellm_params:
+      model: gemini/gemini-2.5-flash
+      api_key: os.environ/GEMINI_KEY_3
+      rpm: 15
+  - model_name: gemini-pool
+    litellm_params:
+      model: gemini/gemini-2.5-flash
+      api_key: os.environ/GEMINI_KEY_4
+      rpm: 15
+  - model_name: kimi-pool
+    litellm_params:
+      model: moonshot/kimi-k2.5
+      api_key: os.environ/KIMI_KEY_1
+      rpm: 20
+  - model_name: kimi-pool
+    litellm_params:
+      model: moonshot/kimi-k2.5
+      api_key: os.environ/KIMI_KEY_2
+      rpm: 20
+  - model_name: kimi-pool
+    litellm_params:
+      model: moonshot/kimi-k2.5
+      api_key: os.environ/KIMI_KEY_3
+      rpm: 20
+  - model_name: kimi-pool
+    litellm_params:
+      model: moonshot/kimi-k2.5
+      api_key: os.environ/KIMI_KEY_4
+      rpm: 20
+
+router_settings:
+  routing_strategy: simple-shuffle
+  num_retries: 3
+
+litellm_settings:
+  drop_params: true

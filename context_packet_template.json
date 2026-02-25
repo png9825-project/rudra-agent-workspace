@@ -1,0 +1,17 @@
+{
+  "taskId": "BIZ-X",
+  "mission": "Describe the core mission",
+  "orchestrator": "Rudra",
+  "agent": "AgentName",
+  "context": {
+    "files": ["/path/to/relevant/file.md"],
+    "links": ["https://relevant-site.com"],
+    "priorFindings": "Brief summary of what we already know"
+  },
+  "constraints": [
+    "Maximum 3 web searches",
+    "Never send emails without approval",
+    "Report findings to SQLite database"
+  ],
+  "deliverable": "Type of output expected (e.g., Markdown Report, JSON Data)"
+}

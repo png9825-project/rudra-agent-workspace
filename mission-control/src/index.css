@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F0F2F5;
+  --color-card: #FFFFFF;
+  --color-primary: #1C1E21;
+  --color-secondary: #65676B;
+  --color-accent: #0064E0;
+  --color-muted: #F0F2F5;
+  --color-gold: #B4975A;
+  --color-green-status: #31A24C;
+}
+
+body {
+  @apply bg-background text-primary font-sans antialiased;
+}
+
+.font-mission {
+  font-family: 'Inter', sans-serif;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+}

@@ -1,0 +1,7 @@
+{
+  "name": "dashboard-scripts",
+  "version": "1.0.0",
+  "dependencies": {
+    "better-sqlite3": "file:../mission-control/node_modules/better-sqlite3"
+  }
+}

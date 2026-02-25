@@ -1,0 +1,72 @@
+[
+  {
+    "id": "TASK-HOA-FENCE",
+    "title": "HOA Violation: Fence Staining - Brookstone McKinney",
+    "agent": "Rudra",
+    "status": "IN PROGRESS",
+    "priority": "High",
+    "time": "2026-02-18 22:35:40",
+    "completed_at": null,
+    "description": "HOA violation notice from The Management Trust Texas (Ref: XN33861065). Property: 6213 Blackstone Dr, McKinney TX 75070. Inspection on 02/11/2026 found fence needs staining. Must submit ACC application BEFORE doing repairs. Attachment: Final Notice_Cert.pdf, Final Notice.pdf, violation photo. Contact: (512) 234-3320 or cs@managementtrust.com"
+  },
+  {
+    "id": "TASK-RENTAL-FOLDER-DOCS",
+    "title": "Organize & Upload Required Documents to Rental Properties Google Drive",
+    "agent": "Ganesh",
+    "status": "IN PROGRESS",
+    "priority": "High",
+    "time": "2026-02-19 00:52:40",
+    "completed_at": null,
+    "description": "Review and populate the Rental Properties Google Drive with all required documents: current & past leases, tenant information, ACC/HOA forms, maintenance records (in shared Excel), insurance, applications, move-in/out checklists, utility and tax records, old correspondence. Maintain README.txt files for each folder for clarity. See folder: https://drive.google.com/drive/folders/1EFV51frYlJgwQYiUx3YVD_i6TzIYNvdB"
+  },
+  {
+    "id": "TASK-YAMCREST-SECURITY",
+    "title": "Yamcrest.com Security Audit & Hardening",
+    "agent": "Rudra",
+    "status": "IN PROGRESS",
+    "priority": "High",
+    "time": "2026-02-19 14:19:17",
+    "completed_at": null,
+    "description": "Security audit of yamcrest.com WordPress site. Found critical issues: admin email exposed via REST API, WordPress version/plugin versions publicly visible, readme.html accessible, XML-RPC enabled, SSL cert expiring March 24. Detailed findings and recommended fixes documented."
+  },
+  {
+    "id": "TASK-YAMCREST-SEO",
+    "title": "Yamcrest.com SEO Audit & Fixes",
+    "agent": "Rudra",
+    "status": "IN PROGRESS",
+    "priority": "HIGH",
+    "time": "2026-02-20 00:24:14",
+    "completed_at": null,
+    "description": "Full SEO audit and implementation: meta titles/descriptions, schema markup, keyword optimization, image alt tags, site structure, page speed, internal linking, XML sitemap, robots.txt. Goal: rank for crystal/gemstone buying keywords in USA."
+  },
+  {
+    "id": "TASK-YAMCREST-DESIGN",
+    "title": "Yamcrest.com Design & UX Improvements",
+    "agent": "Rudra",
+    "status": "PENDING",
+    "priority": "HIGH",
+    "time": "2026-02-20 00:24:14",
+    "completed_at": null,
+    "description": "Design and UX improvements: homepage hero clarity, mobile responsiveness, product page layout, typography, color consistency, trust signals (reviews, badges), navigation structure, footer cleanup."
+  },
+  {
+    "id": "TASK-YAMCREST-USERFLOW",
+    "title": "Yamcrest.com User Flow & Conversion Optimization",
+    "agent": "Rudra",
+    "status": "PENDING",
+    "priority": "MEDIUM",
+    "time": "2026-02-20 00:24:14",
+    "completed_at": null,
+    "description": "User flow and conversion improvements: checkout funnel, product discovery, category browsing, wishlist/cart UX, upsell/cross-sell, email capture, abandoned cart, crystal quiz/guide for new buyers."
+  },
+  {
+    "id": "TASK-1771799691236",
+    "title": "how i can build similar nate heark openclaw kalus dahsboard, create doc\n",
+    "agent": "Rudra",
+    "status": "DONE",
+    "priority": "Medium",
+    "time": "04:34 PM",
+    "completed_at": "2026-02-22 22:40:18",
+    "description": ""
+  }
+]

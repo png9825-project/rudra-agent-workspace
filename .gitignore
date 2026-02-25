@@ -1,0 +1,46 @@
+# Git Ignore — Workspace
+
+# Environment files (all levels)
+.env
+*.env
+.env.*
+**/.env
+**/.env.*
+**/*.env
+
+# Keys & secrets
+*.key
+*.secret
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Memory & daily logs (private)
+memory/raw/
+memory/daily_summaries/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build artifacts
+dist/
+.next/
+/out/
+build/
+
+# Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+*.backup
+*.bak
