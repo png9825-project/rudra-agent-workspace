@@ -104,6 +104,16 @@ const get = (flag) => {
       console.log(JSON.stringify({ id, state, note: transitionNote, task: { id: r.id, status: r.status } }));
       break;
     }
+    case 'comment': {
+      // Add a comment to a task: --id <id> --text "..." [--actor rudra|agent]
+      const id = get('--id');
+      const text = get('--text');
+      const actor = get('--actor') || 'rudra';
+      if (!id || !text) { console.error('comment requires --id and --text'); process.exit(1); }
+      const comment = await api('POST', `/api/tasks/${id}/comments`, { text, actor });
+      console.log(`[comment] ${comment.id} added to ${id}`);
+      break;
+    }
     case 'cleanup-stale': {
       // Auto-close tasks stuck in-progress for 24h+ without updates
       const tasks = await api('GET', '/api/tasks');
@@ -126,7 +136,7 @@ const get = (flag) => {
     }
     default:
       console.error(`Unknown command: ${cmd}`);
-      console.error('Commands: create | pickup | complete | update | transition | list | cleanup-stale');
+      console.error('Commands: create | pickup | complete | update | transition | comment | list | cleanup-stale');
       process.exit(1);
   }
 })().catch(e => {
